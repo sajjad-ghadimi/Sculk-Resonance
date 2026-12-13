@@ -1,0 +1,27 @@
+{
+  "parent": "sculkresonance:forged_in_the_dark",
+  "criteria": {
+    "who_needs_mending": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.sculk_resonance.who_needs_mending.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "sculkresonance:sculk_mace"
+    },
+    "title": {
+      "translate": "advancement.sculk_resonance.who_needs_mending.title"
+    }
+  },
+  "requirements": [
+    [
+      "who_needs_mending"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

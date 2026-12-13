@@ -1,0 +1,26 @@
+{
+  "parent": "sculkresonance:warden_slayer",
+  "criteria": {
+    "thats_a_lot_of_souls": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.sculk_resonance.thats_a_lot_of_souls.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "sculkresonance:sculk_chestplate"
+    },
+    "title": {
+      "translate": "advancement.sculk_resonance.thats_a_lot_of_souls.title"
+    }
+  },
+  "requirements": [
+    [
+      "thats_a_lot_of_souls"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

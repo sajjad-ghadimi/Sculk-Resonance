@@ -1,0 +1,29 @@
+{
+  "parent": "sculkresonance:thats_a_lot_of_souls",
+  "criteria": {
+    "just_in_case": {
+      "conditions": {
+        "recipe_id": "sculkresonance:soul_bottle"
+      },
+      "trigger": "minecraft:recipe_crafted"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.sculk_resonance.just_in_case.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "sculkresonance:soul_bottle"
+    },
+    "title": {
+      "translate": "advancement.sculk_resonance.just_in_case.title"
+    }
+  },
+  "requirements": [
+    [
+      "just_in_case"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

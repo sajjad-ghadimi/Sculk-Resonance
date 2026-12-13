@@ -1,0 +1,27 @@
+{
+  "parent": "sculkresonance:forged_in_the_dark",
+  "criteria": {
+    "anti_air_protocol": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.sculk_resonance.anti_air_protocol.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "sculkresonance:sculk_sword"
+    },
+    "title": {
+      "translate": "advancement.sculk_resonance.anti_air_protocol.title"
+    }
+  },
+  "requirements": [
+    [
+      "anti_air_protocol"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

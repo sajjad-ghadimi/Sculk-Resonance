@@ -1,0 +1,27 @@
+{
+  "criteria": {
+    "rootadvancement": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "minecraft:textures/block/sculk.png",
+    "description": {
+      "translate": "advancement.sculk_resonance.root_advancement.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "sculkresonance:sculk_fragment"
+    },
+    "title": {
+      "translate": "advancement.sculk_resonance.root_advancement.title"
+    }
+  },
+  "requirements": [
+    [
+      "rootadvancement"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

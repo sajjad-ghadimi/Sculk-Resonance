@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:silence_armor_trim_smithing_template"
+    },
+    "B": {
+      "item": "minecraft:echo_shard"
+    }
+  },
+  "pattern": [
+    " B ",
+    "BAB",
+    " B "
+  ],
+  "result": {
+    "count": 1,
+    "id": "sculkresonance:sculk_upgrade_smithing_template"
+  }
+}

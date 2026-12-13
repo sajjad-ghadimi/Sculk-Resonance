@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "B": {
+      "item": "sculkresonance:sculk_fragment"
+    },
+    "C": {
+      "item": "minecraft:heavy_core"
+    },
+    "D": {
+      "item": "minecraft:breeze_rod"
+    }
+  },
+  "pattern": [
+    "BCB",
+    " A ",
+    " D "
+  ],
+  "result": {
+    "count": 1,
+    "id": "sculkresonance:sculk_mace"
+  }
+}

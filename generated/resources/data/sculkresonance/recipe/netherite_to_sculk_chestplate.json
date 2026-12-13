@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "addition": {
+    "item": "sculkresonance:sculk_fragment"
+  },
+  "base": {
+    "item": "minecraft:netherite_chestplate"
+  },
+  "result": {
+    "count": 1,
+    "id": "sculkresonance:sculk_chestplate"
+  },
+  "template": {
+    "item": "sculkresonance:sculk_upgrade_smithing_template"
+  }
+}

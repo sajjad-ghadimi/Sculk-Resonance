@@ -1,0 +1,73 @@
+{
+  "parent": "sculkresonance:forged_in_the_dark",
+  "criteria": {
+    "has_sculk_boots": {
+      "conditions": {
+        "items": [
+          {
+            "items": "sculkresonance:sculk_boots"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_sculk_chestplate": {
+      "conditions": {
+        "items": [
+          {
+            "items": "sculkresonance:sculk_chestplate"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_sculk_helmet": {
+      "conditions": {
+        "items": [
+          {
+            "items": "sculkresonance:sculk_helmet"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_sculk_leggings": {
+      "conditions": {
+        "items": [
+          {
+            "items": "sculkresonance:sculk_leggings"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.sculk_resonance.mini_warden.description"
+    },
+    "frame": "challenge",
+    "icon": {
+      "count": 1,
+      "id": "sculkresonance:sculk_boots"
+    },
+    "title": {
+      "translate": "advancement.sculk_resonance.mini_warden.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_sculk_helmet"
+    ],
+    [
+      "has_sculk_chestplate"
+    ],
+    [
+      "has_sculk_leggings"
+    ],
+    [
+      "has_sculk_boots"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

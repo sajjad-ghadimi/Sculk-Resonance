@@ -1,0 +1,64 @@
+{
+  "parent": "sculkresonance:warden_slayer",
+  "criteria": {
+    "netherite_to_sculk_boots": {
+      "conditions": {
+        "recipe_id": "sculkresonance:netherite_to_sculk_boots"
+      },
+      "trigger": "minecraft:recipe_crafted"
+    },
+    "netherite_to_sculk_chestplate": {
+      "conditions": {
+        "recipe_id": "sculkresonance:netherite_to_sculk_chestplate"
+      },
+      "trigger": "minecraft:recipe_crafted"
+    },
+    "netherite_to_sculk_helmet": {
+      "conditions": {
+        "recipe_id": "sculkresonance:netherite_to_sculk_helmet"
+      },
+      "trigger": "minecraft:recipe_crafted"
+    },
+    "netherite_to_sculk_leggings": {
+      "conditions": {
+        "recipe_id": "sculkresonance:netherite_to_sculk_leggings"
+      },
+      "trigger": "minecraft:recipe_crafted"
+    },
+    "sculk_mace": {
+      "conditions": {
+        "recipe_id": "sculkresonance:sculk_mace"
+      },
+      "trigger": "minecraft:recipe_crafted"
+    },
+    "sculk_sword": {
+      "conditions": {
+        "recipe_id": "sculkresonance:sculk_sword"
+      },
+      "trigger": "minecraft:recipe_crafted"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.sculk_resonance.forged_in_the_dark.description"
+    },
+    "icon": {
+      "count": 1,
+      "id": "sculkresonance:sculk_leggings"
+    },
+    "title": {
+      "translate": "advancement.sculk_resonance.forged_in_the_dark.title"
+    }
+  },
+  "requirements": [
+    [
+      "sculk_mace",
+      "sculk_sword",
+      "netherite_to_sculk_helmet",
+      "netherite_to_sculk_chestplate",
+      "netherite_to_sculk_leggings",
+      "netherite_to_sculk_boots"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

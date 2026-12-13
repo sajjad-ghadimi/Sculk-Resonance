@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "sculkresonance:item/sculk_upgrade_smithing_template"
+  }
+}

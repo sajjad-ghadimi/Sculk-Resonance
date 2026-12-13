@@ -1,0 +1,27 @@
+{
+  "parent": "sculkresonance:mini_warden",
+  "criteria": {
+    "taste_your_own_medicine": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.sculk_resonance.taste_your_own_medicine.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "sculkresonance:sculk_helmet"
+    },
+    "title": {
+      "translate": "advancement.sculk_resonance.taste_your_own_medicine.title"
+    }
+  },
+  "requirements": [
+    [
+      "taste_your_own_medicine"
+    ]
+  ],
+  "sends_telemetry_event": true
+}
