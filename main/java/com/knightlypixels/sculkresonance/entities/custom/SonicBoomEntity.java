@@ -31,12 +31,16 @@ import java.util.List;
 import java.util.Map;
 import java.util.Random;
 import java.util.Set;
+import java.util.UUID;
 
 public class SonicBoomEntity extends Entity {
 
     private final Random random = new Random();
+    private final Set<UUID> hitEntities = new HashSet<>();
     private int strikeTime = 0;
     private LivingEntity shooter;
+    private Vec3 lockedLookVec;
+    private Vec3 lockedStartPos;
 
     public SonicBoomEntity(EntityType<?> entityType, Level level) {
         super(entityType, level);
@@ -52,6 +56,14 @@ public class SonicBoomEntity extends Entity {
 
         if (!this.level().isClientSide) {
             if (this.strikeTime == 0) {
+                if (this.shooter != null) {
+                    this.lockedLookVec = this.shooter.getLookAngle().normalize();
+                    this.lockedStartPos = this.shooter.getEyePosition();
+                } else {
+                    this.lockedLookVec = this.getLookAngle().normalize();
+                    this.lockedStartPos = this.position().add(0, 1.0, 0);
+                }
+
                 Vec3 soundPos = (this.shooter != null) ? this.shooter.position() : this.position();
 
                 this.level().playSound(
@@ -79,16 +91,8 @@ public class SonicBoomEntity extends Entity {
     }
 
     private void performDirectionalSonicBeam(int minDistance, int maxDistance) {
-        Vec3 lookVec;
-        Vec3 startPos;
-
-        if (this.shooter != null) {
-            lookVec = this.shooter.getLookAngle().normalize();
-            startPos = this.shooter.getEyePosition();
-        } else {
-            lookVec = this.getLookAngle().normalize();
-            startPos = this.position().add(0, 1.0, 0);
-        }
+        Vec3 lookVec = (this.lockedLookVec != null) ? this.lockedLookVec : this.getLookAngle().normalize();
+        Vec3 startPos = (this.lockedStartPos != null) ? this.lockedStartPos : this.position().add(0, 1.0, 0);
 
         double beamRadius = 3.0;
         double beamRadiusSq = beamRadius * beamRadius;
@@ -168,7 +172,7 @@ public class SonicBoomEntity extends Entity {
             List<LivingEntity> targets = this.level().getEntitiesOfClass(
                     LivingEntity.class,
                     stepBox,
-                    entity -> !entity.is(this.shooter) && !entity.is(this)
+                    entity -> !entity.is(this.shooter) && !entity.is(this) && !hitEntities.contains(entity.getUUID())
             );
 
             for (LivingEntity target : targets) {
@@ -182,6 +186,8 @@ public class SonicBoomEntity extends Entity {
                 }
 
                 if (damageAmount > 0.0F) {
+                    hitEntities.add(target.getUUID());
+
                     if (this.shooter != null) {
                         target.hurt(this.damageSources().indirectMagic(this, this.shooter), damageAmount);
                     } else {
