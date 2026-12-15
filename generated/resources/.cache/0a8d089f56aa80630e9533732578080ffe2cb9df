@@ -1,6 +1,10 @@
-// 1.21.1	2026-10-12T20:45:31.911483	Tags for minecraft:item mod id sculkresonance
+// 1.21.1	2026-12-15T10:11:56.1413123	Tags for minecraft:item mod id sculkresonance
 c529c2c280c18d8a0f4b72c00410ceacf07e948b data/minecraft/tags/item/enchantable/armor.json
+2e01c50366d49c76b6e9550b2efc2c33d2ceede8 data/minecraft/tags/item/enchantable/chest_armor.json
 55cf1a539f2075c92fa0f00e77b378113f5d03ce data/minecraft/tags/item/enchantable/durability.json
+a86dbf9b58614112e67518012fa2e9854f7a0234 data/minecraft/tags/item/enchantable/foot_armor.json
+c14bb6e6ea91278ee2b8ea7da603a60cd896cae4 data/minecraft/tags/item/enchantable/head_armor.json
+a88b0958cc909bd35b45756f317774e8c14bcaab data/minecraft/tags/item/enchantable/leg_armor.json
 7f58b14c85baa841ecf52189285639fb4acd8235 data/minecraft/tags/item/enchantable/mace.json
 ec647568b66579f713b399f6ca5a7ff6b95c3c55 data/minecraft/tags/item/enchantable/sharp_weapon.json
 ec647568b66579f713b399f6ca5a7ff6b95c3c55 data/minecraft/tags/item/enchantable/sword.json
